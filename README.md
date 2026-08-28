@@ -26,7 +26,7 @@ A high-performance console ledger application built in C++ implementing a custom
 
 **1. Clone Repository**
 ```bash
-git clone [https://github.com/MusaQureshi90/cpp-banking-management-system.git](https://github.com/MusaQureshi90/cpp-banking-management-system.git)
+git clone https://github.com/MusaQureshi90/cpp-banking-management-system.git
 cd cpp-banking-management-system
 ```
 
